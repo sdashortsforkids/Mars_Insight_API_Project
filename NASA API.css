@@ -1,0 +1,34 @@
+body {
+    font-family: Avenir Next, serif;
+    background-color: #b34141;
+    color: white;
+    text-align: center;
+}
+button {
+    color: white;
+    background-color: black;
+    font-size: 17px;
+    font-family: Avenir Next, sans-serif;
+    padding:12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #292929;
+}
+#weather {
+    background-color: lightcoral;
+    margin-top: 25px;
+    text-align: center;
+    line-height: 1.4;
+    border-radius: 20px;
+    
+}
+#mars {
+    color: #fb855c;
+}
+.container {
+    width: 400px;
+    margin: 100px auto;
+    padding: 30px;
+}
